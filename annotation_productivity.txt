@@ -1,0 +1,10 @@
+ANNOTATION PRODUCTIVITY REPORT
+Total Tasks: 1000
+Completed: 970
+Rejected: 20
+Pending: 30
+Completion: 97.00%
+Rejection: 2.06%
+Pending: 3.00%
+Quality: 97.94%
+Accepted Tasks: 950
